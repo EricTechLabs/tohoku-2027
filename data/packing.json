@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pack-1",
+    "category": "證件",
+    "label": "護照"
+  },
+  {
+    "id": "pack-2",
+    "category": "證件",
+    "label": "台灣駕照與日文譯本"
+  },
+  {
+    "id": "pack-3",
+    "category": "證件",
+    "label": "信用卡與日圓現金"
+  },
+  {
+    "id": "pack-4",
+    "category": "證件",
+    "label": "離線保存個人票券（勿上傳網站）"
+  },
+  {
+    "id": "pack-5",
+    "category": "證件",
+    "label": "旅遊保險資料"
+  },
+  {
+    "id": "pack-6",
+    "category": "冬季裝備",
+    "label": "防滑防水鞋"
+  },
+  {
+    "id": "pack-7",
+    "category": "冬季裝備",
+    "label": "鞋用防滑套"
+  },
+  {
+    "id": "pack-8",
+    "category": "冬季裝備",
+    "label": "保暖內層與中層"
+  },
+  {
+    "id": "pack-9",
+    "category": "冬季裝備",
+    "label": "防風防水外套"
+  },
+  {
+    "id": "pack-10",
+    "category": "冬季裝備",
+    "label": "帽子、圍巾與手套"
+  },
+  {
+    "id": "pack-11",
+    "category": "冬季裝備",
+    "label": "暖暖包"
+  },
+  {
+    "id": "pack-12",
+    "category": "電子用品",
+    "label": "手機與充電線"
+  },
+  {
+    "id": "pack-13",
+    "category": "電子用品",
+    "label": "行動電源"
+  },
+  {
+    "id": "pack-14",
+    "category": "電子用品",
+    "label": "充電器與轉接頭"
+  },
+  {
+    "id": "pack-15",
+    "category": "電子用品",
+    "label": "網路漫遊或 eSIM"
+  },
+  {
+    "id": "pack-16",
+    "category": "生活用品",
+    "label": "個人藥品"
+  },
+  {
+    "id": "pack-17",
+    "category": "生活用品",
+    "label": "保濕用品與護唇膏"
+  },
+  {
+    "id": "pack-18",
+    "category": "生活用品",
+    "label": "換洗衣物與襪子"
+  },
+  {
+    "id": "pack-19",
+    "category": "生活用品",
+    "label": "盥洗用品"
+  },
+  {
+    "id": "pack-20",
+    "category": "生活用品",
+    "label": "隨身水瓶"
+  }
+]

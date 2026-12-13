@@ -1,0 +1,277 @@
+[
+  {
+    "id": "flight-in",
+    "name": "台灣虎航 IT772",
+    "date": "2027-01-09",
+    "departure": "13:25",
+    "arrival": "17:55",
+    "route": "高雄小港機場（KHH） → 仙台機場（SDJ）",
+    "status": "confirmed",
+    "notes": "起飛與抵達時間均為當地時間。",
+    "departureZone": "台灣",
+    "arrivalZone": "日本",
+    "mapQuery": "高雄國際機場 國際航廈",
+    "sources": [
+      {
+        "label": "台灣虎航官方時刻表",
+        "url": "https://www.tigerairtw.com/zh-TW/flight-info/flight-schedule"
+      }
+    ]
+  },
+  {
+    "id": "access-in",
+    "name": "仙台空港 Access Line",
+    "date": "2027-01-09",
+    "departure": "",
+    "arrival": "",
+    "route": "仙台機場 → 仙台站",
+    "status": "planned",
+    "notes": "入境領行李後依指標搭車，無指定班次。",
+    "boarding": "空港航廈 2 樓連通仙台空港站 2 樓，搭「仙台」方向。抵達後往 JR 仙台站西口。",
+    "mapQuery": "仙台空港駅",
+    "sources": [
+      {
+        "label": "仙台空港鐵道車站指南",
+        "url": "https://www.senat.co.jp/timetable/sendaiair"
+      }
+    ]
+  },
+  {
+    "id": "senzan",
+    "name": "JR 仙山線",
+    "date": "2027-01-10",
+    "departure": "09:11",
+    "arrival": "",
+    "route": "仙台站 → 山形站",
+    "status": "planned",
+    "notes": "抵達山形站後用午餐，再進新幹線改札。",
+    "boarding": "JR 仙台站 7、8 號月台區，確認列車開往「山形」與當日月台。",
+    "mapQuery": "JR 仙台駅",
+    "sources": [
+      {
+        "label": "JR 仙台站構內圖",
+        "url": "https://www.jreast.co.jp/estation/stations/913.html"
+      }
+    ]
+  },
+  {
+    "id": "ts133",
+    "name": "Tsubasa 133",
+    "date": "2027-01-10",
+    "departure": "12:45",
+    "arrival": "13:16",
+    "route": "山形站 → 大石田站",
+    "status": "booked",
+    "notes": "四人已訂票。請以個人手中的訂票資訊核對當日月台。",
+    "boarding": "JR 山形站新幹線 1、2 號月台區，搭「新庄」方向，到大石田下車。確切月台以車站看板為準。",
+    "mapQuery": "JR 山形駅",
+    "sources": [
+      {
+        "label": "JR 山形站構內圖",
+        "url": "https://www.jreast.co.jp/estation/stations/1600.html"
+      }
+    ]
+  },
+  {
+    "id": "shuttle-up",
+    "name": "古勢起屋別館上山接駁",
+    "date": "2027-01-10",
+    "departure": "13:40",
+    "arrival": "14:10–14:20",
+    "route": "大石田站 → 銀山溫泉",
+    "status": "confirmed",
+    "notes": "接駁時間已確認。官網表內的新幹線對接時間為舊資料，請使用這次的訂票資訊。",
+    "boarding": "JR 大石田站出站後依飯店通知找接駁車。車程約 30–40 分鐘，確切集合點依飯店通知。",
+    "mapQuery": "JR 大石田駅",
+    "sources": [
+      {
+        "label": "古勢起屋別館交通指南",
+        "url": "https://www.kosekiya.jp/access/"
+      }
+    ]
+  },
+  {
+    "id": "shuttle-down",
+    "name": "古勢起屋別館下山接駁",
+    "date": "2027-01-11",
+    "departure": "10:20",
+    "arrival": "",
+    "route": "銀山溫泉 → 大石田站",
+    "status": "confirmed",
+    "notes": "PPT 約 11:00 抵達；以飯店當日通知為準。",
+    "boarding": "從銀山溫泉街搭飯店接駁前往 JR 大石田站。上車處依飯店通知。",
+    "mapQuery": "銀山温泉",
+    "sources": [
+      {
+        "label": "古勢起屋別館交通指南",
+        "url": "https://www.kosekiya.jp/access/"
+      }
+    ]
+  },
+  {
+    "id": "ts140",
+    "name": "Tsubasa 140",
+    "date": "2027-01-11",
+    "departure": "11:27",
+    "arrival": "12:03",
+    "route": "大石田站 → 山形站",
+    "status": "booked",
+    "notes": "四人已訂票。",
+    "boarding": "JR 大石田站搭山形新幹線上行「山形・福島」方向，在山形下車後往東口。",
+    "mapQuery": "JR 大石田駅",
+    "sources": [
+      {
+        "label": "JR 大石田站上行資訊",
+        "url": "https://timetables.jreast.co.jp/2612/timetable/tt0305/0305020.html"
+      }
+    ]
+  },
+  {
+    "id": "yamakobus",
+    "name": "山交巴士",
+    "date": "2027-01-11",
+    "departure": "12:20",
+    "arrival": "12:57",
+    "route": "山形站 → 藏王溫泉",
+    "status": "planned",
+    "notes": "1/11 是成人之日，適用假日時刻表。免預約、座位滿即無法搭乘。備案 13:20 出發、13:57 抵達。",
+    "boarding": "JR 山形站東口，山形站前 1 號乘車處。搭 Z90「蔵王温泉」到巴士總站。",
+    "mapQuery": "山形駅前 バス 1番のりば",
+    "sources": [
+      {
+        "label": "山交巴士 Z90 時刻表",
+        "url": "https://www.yamagatakotsu.jp/busroute1/z90/"
+      }
+    ]
+  },
+  {
+    "id": "ropeway",
+    "name": "藏王纜車",
+    "date": "2027-01-12",
+    "departure": "08:30",
+    "arrival": "",
+    "route": "山麓站 → 樹冰高原站 → 地藏山頂站",
+    "status": "pending",
+    "notes": "預計搭乘；優先乘車券尚待開賣及預約，未訂票。依風雪與營運調整。",
+    "boarding": "蔵王山麓駅搭山麓線，於樹氷高原駅換山頂線，至地蔵山頂駅。",
+    "mapQuery": "蔵王ロープウェイ 蔵王山麓駅",
+    "sources": [
+      {
+        "label": "藏王纜車官方營運",
+        "url": "https://www.zaoropeway.co.jp/winter/guide.php"
+      }
+    ]
+  },
+  {
+    "id": "central",
+    "name": "中央纜車",
+    "date": "2027-01-12",
+    "departure": "13:15",
+    "arrival": "",
+    "route": "溫泉站 → 鳥兜山",
+    "status": "planned",
+    "notes": "12:45 前往溫泉站；預計搭乘。",
+    "boarding": "從蔵王中央ロープウェイ温泉駅搭到鳥兜駅。兩座纜車的入口不同。",
+    "mapQuery": "蔵王中央ロープウェイ 温泉駅",
+    "sources": [
+      {
+        "label": "中央纜車官方營運",
+        "url": "https://zaochuoropeway.co.jp/jp/winter/guide.php"
+      }
+    ]
+  },
+  {
+    "id": "express",
+    "name": "藏王直達仙台高速巴士",
+    "date": "2027-01-13",
+    "departure": "15:30",
+    "arrival": "16:55",
+    "route": "藏王溫泉巴士總站 → 仙台站東口",
+    "status": "booked",
+    "notes": "成人四位已付款及訂票。建議 15:10 抵達總站；到仙台後穿越車站至西口。",
+    "boarding": "到藏王溫泉巴士總站，確認看板為「仙台駅東口」方向。有票仍建議提早到站。",
+    "mapQuery": "蔵王温泉バスターミナル",
+    "sources": [
+      {
+        "label": "山交巴士冬季直達線",
+        "url": "https://www.yamagatakotsu.jp/highwaybus/post-9.html"
+      }
+    ]
+  },
+  {
+    "id": "orix",
+    "name": "ORIX Rent A Car 仙台站前店",
+    "date": "2027-01-14",
+    "departure": "08:00",
+    "arrival": "",
+    "route": "ORIX 仙台站前店取車及還車",
+    "status": "confirmed",
+    "notes": "兩天租車已確認，不租 ETC 卡。取車確認雪地胎、4WD、油種與車況，回程加油後於約定時間前還車。",
+    "boarding": "〒980-0021 宮城県仙台市青葉区中央2丁目11−10。JR 仙台站西口步行約 8 分鐘，或地下鐵廣瀨通站東1出口步行約 2 分鐘。",
+    "mapQuery": "オリックスレンタカー 仙台駅前店 青葉区中央2-11-10",
+    "sources": [
+      {
+        "label": "ORIX 門市資訊",
+        "url": "https://car.orix.co.jp/shops/?md=view&shops_pk=50"
+      }
+    ],
+    "returnDate": "2027-01-15",
+    "returnDeadline": "19:00",
+    "returnNotes": "返回仙台後先加油，於 19:00 前回同一間門市還車。"
+  },
+  {
+    "id": "cruise",
+    "name": "松島觀光船",
+    "date": "2027-01-15",
+    "departure": "13:00",
+    "arrival": "13:50",
+    "route": "松島海岸觀光船",
+    "status": "onsite",
+    "notes": "暫定 50 分鐘環島航程，現場購票，出航依風浪及船公司公告。",
+    "boarding": "到松島海岸中央碼頭附近的售票處購買仁王丸周遊券，依現場指標排隊。",
+    "mapQuery": "松島島巡り観光船 中央桟橋",
+    "sources": [
+      {
+        "label": "松島島巡觀光船時刻表",
+        "url": "https://www.matsushima.or.jp/timesheet/"
+      }
+    ]
+  },
+  {
+    "id": "access-out",
+    "name": "仙台空港 Access Line",
+    "date": "2027-01-16",
+    "departure": "約 15:00",
+    "arrival": "",
+    "route": "仙台站 → 仙台機場",
+    "status": "planned",
+    "notes": "不指定班次；天候不穩時提早出發。",
+    "boarding": "JR 仙台站依「仙台空港」方向與電子看板找月台。抵達仙台空港站後，經 2 樓通道進航廈。",
+    "mapQuery": "JR 仙台駅",
+    "sources": [
+      {
+        "label": "JR 仙台站構內圖",
+        "url": "https://www.jreast.co.jp/estation/stations/913.html"
+      }
+    ]
+  },
+  {
+    "id": "flight-out",
+    "name": "台灣虎航 IT773",
+    "date": "2027-01-16",
+    "departure": "18:50",
+    "arrival": "22:30",
+    "route": "仙台機場（SDJ） → 高雄小港機場（KHH）",
+    "status": "confirmed",
+    "notes": "起飛與抵達時間均為當地時間。",
+    "departureZone": "日本",
+    "arrivalZone": "台灣",
+    "mapQuery": "仙台国際空港",
+    "sources": [
+      {
+        "label": "台灣虎航官方時刻表",
+        "url": "https://www.tigerairtw.com/zh-TW/flight-info/flight-schedule"
+      }
+    ]
+  }
+]

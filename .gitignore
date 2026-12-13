@@ -1,0 +1,9 @@
+.DS_Store
+*.pptx
+*.pdf
+node_modules/
+work/
+.env*
+
+# Photos for personal local preview only
+/assets/images/local-preview/

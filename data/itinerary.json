@@ -1,0 +1,779 @@
+{
+  "days": [
+    {
+      "id": "day-1",
+      "date": "2027-01-09",
+      "title": "抵達仙台",
+      "locationId": "sendai",
+      "hotelId": "sendai",
+      "events": [
+        {
+          "id": "d1-e0",
+          "transportId": "flight-in"
+        },
+        {
+          "id": "d1-e1",
+          "transportId": "access-in"
+        },
+        {
+          "id": "d1-e2",
+          "time": "晚間",
+          "title": "入住仙台西口飯店",
+          "detail": "晚餐自理，先安頓行李，好好休息。"
+        }
+      ],
+      "meals": [
+        "早餐：自理",
+        "午餐：自理",
+        "晚餐：自理"
+      ],
+      "backup": "若航班或鐵路延誤，先確認末班車及飯店入住通知。",
+      "description": "雪國旅程，從仙台的第一盞暖燈開始。",
+      "photoIds": [
+        "sendai-snow"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "入境後走到 1 樓國際線到達大廳",
+            "detail": "抵達後辦理入境、領行李、過海關，從「国際線到着口」走到 1 樓大廳。",
+            "timePart": "arrival",
+            "mapQuery": "仙台国際空港",
+            "transportId": "flight-in"
+          },
+          {
+            "title": "穿過噴水廣場，上 2 樓過連通橋",
+            "detail": "出到達大廳後朝銀行方向走，穿過有噴水池的「センタープラザ」，搭左前方手扶梯上 2 樓。找「仙台空港駅」指標過連通橋，過橋後步行約 2 分鐘到改札口。",
+            "mapQuery": "仙台空港駅 宮城県"
+          },
+          {
+            "title": "搭空港 Access Line，往「仙台」",
+            "detail": "每人可刷 Suica 等交通 IC 卡或買紙票。現行成人單程 IC ¥672、紙票 ¥680。搭「仙台行」，在終點 JR 仙台站下車，名取不用換車，約 25–30 分鐘。參考班次 18:35→19:02、19:00→19:27、19:28→19:56。依出關時間和看板選班，延誤時先確認末班車。",
+            "mapQuery": "仙台空港駅 宮城県",
+            "transportId": "access-in"
+          },
+          {
+            "title": "JR 仙台站下車，走中央改札口、西口",
+            "detail": "空港線通常到 3、4 號月台。下車後上 2 樓，找「中央改札口」，出閘後往「西口」。一般路線走站前行人平台，約 4 分鐘到飯店。",
+            "mapQuery": "ダイワロイネットホテル仙台西口 PREMIER 仙台市青葉区中央3-7-25"
+          },
+          {
+            "title": "雪雨天走地下通道，上飯店 4 樓櫃檯",
+            "detail": "出 JR 改札後，跟「地下鉄」指標走地下通道，找地下鐵仙台站「西1」出口出地面，約 1 分鐘到飯店。不須進地下鐵閘門。認準「仙台西口 PREMIER」，進飯店搭電梯到 4 樓櫃檯。",
+            "mapQuery": "ダイワロイネットホテル仙台西口 PREMIER 仙台市青葉区中央3-7-25"
+          }
+        ],
+        "sources": [
+          {
+            "label": "仙台機場官方動線",
+            "url": "https://www.sendai-airport.co.jp/access/"
+          },
+          {
+            "label": "JR 仙台站構內圖",
+            "url": "https://www.jreast.co.jp/estation/stations/913.html"
+          },
+          {
+            "label": "仙台飯店官方交通圖",
+            "url": "https://www.daiwaroynet.jp/sendai-nishiguchi/assets/hotel_brochure.pdf#page=4"
+          },
+          {
+            "label": "空港線時刻表",
+            "url": "https://www.senat.co.jp/timetable/sendaiair/"
+          },
+          {
+            "label": "空港線票價",
+            "url": "https://www.senat.co.jp/fare/sendai/"
+          },
+          {
+            "label": "空港線搭乘說明",
+            "url": "https://www.senat.co.jp/question/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-2",
+      "date": "2027-01-10",
+      "title": "走進銀山溫泉",
+      "locationId": "ginzan",
+      "hotelId": "ginzan",
+      "events": [
+        {
+          "id": "d2-e0",
+          "time": "08:30",
+          "title": "飯店退房",
+          "detail": "預留步行至仙台站時間。"
+        },
+        {
+          "id": "d2-e1",
+          "transportId": "senzan"
+        },
+        {
+          "id": "d2-e2",
+          "time": "午間",
+          "title": "山形站午餐",
+          "detail": "用餐與休息。"
+        },
+        {
+          "id": "d2-e3",
+          "transportId": "ts133"
+        },
+        {
+          "id": "d2-e4",
+          "transportId": "shuttle-up"
+        },
+        {
+          "id": "d2-e5",
+          "time": "午後",
+          "title": "銀山溫泉街散步",
+          "detail": "木造旅館、白銀橋與暖黃瓦斯燈。"
+        },
+        {
+          "id": "d2-e6",
+          "time": "晚間",
+          "title": "旅館晚餐・泡湯・夜景",
+          "detail": "依旅館用餐時間安排。"
+        }
+      ],
+      "meals": [
+        "早餐：自理",
+        "午餐：山形站",
+        "晚餐：旅館提供"
+      ],
+      "backup": "風雪時縮短戶外散步；接駁異動先向飯店確認。",
+      "description": "沿著銀山川散步，把黃昏留給雪與溫泉。",
+      "photoIds": [
+        "ginzan-dusk"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "飯店退房，從西口進 JR 仙台站",
+            "detail": "08:30 退房後走回 JR 仙台站。由 2 樓中央改札口進站，找「仙山線」與「山形」方向。",
+            "mapQuery": "JR仙台駅"
+          },
+          {
+            "title": "搭 JR 仙山線快速到山形站",
+            "detail": "依 JR 目前公布的週末時刻，快速 3827M 預定從仙台站 7 號月台出發，10:35 到山形。請核對看板顯示的終點「山形」與當日月台。",
+            "mapQuery": "JR山形駅",
+            "transportId": "senzan"
+          },
+          {
+            "title": "山形站午餐後，進山形新幹線改札",
+            "detail": "先在山形站用午餐。回站後找「新幹線」，往山形新幹線 1、2 號月台區，核對看板與手中車票的 Tsubasa 133／つばさ133，搭新庄方向。到大石田站下車。兩段新幹線均已訂票。",
+            "mapQuery": "JR山形駅",
+            "transportId": "ts133"
+          },
+          {
+            "title": "大石田站轉古勢起屋別館接駁",
+            "detail": "出站後留意旅館接駁通知與車上標示。13:40 接駁停靠的大石田站集合點尚未確認，以旅館通知為準。抵達溫泉街後往「古勢起屋別館」。",
+            "mapQuery": "JR大石田駅",
+            "transportId": "shuttle-up"
+          }
+        ],
+        "sources": [
+          {
+            "label": "JR 仙台站構內圖",
+            "url": "https://www.jreast.co.jp/estation/stations/913.html"
+          },
+          {
+            "label": "JR 山形站構內圖",
+            "url": "https://www.jreast.co.jp/estation/stations/1600.html"
+          },
+          {
+            "label": "古勢起屋別館接駁",
+            "url": "https://www.kosekiya.jp/access/"
+          },
+          {
+            "label": "JR 仙山線快速詳情",
+            "url": "https://timetables.jreast.co.jp/2612/train/090/090191.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-3",
+      "date": "2027-01-11",
+      "title": "銀山到藏王",
+      "locationId": "zao",
+      "hotelId": "zao",
+      "events": [
+        {
+          "id": "d3-e0",
+          "time": "早晨",
+          "title": "飯店早餐與晨間散步",
+          "detail": "收拾行李，準備下山。"
+        },
+        {
+          "id": "d3-e1",
+          "transportId": "shuttle-down"
+        },
+        {
+          "id": "d3-e2",
+          "transportId": "ts140"
+        },
+        {
+          "id": "d3-e3",
+          "transportId": "yamakobus"
+        },
+        {
+          "id": "d3-e4",
+          "time": "午後",
+          "title": "藏王溫泉街自由活動",
+          "detail": "飯店入住，散步與泡湯。"
+        }
+      ],
+      "meals": [
+        "早餐：旅館提供",
+        "午餐：自理，依轉乘安排",
+        "晚餐：飯店提供"
+      ],
+      "backup": "若錯過 12:20 巴士，改搭 13:20，13:57 抵達。",
+      "description": "換一座溫泉小鎮，慢慢走入山中的白。",
+      "photoIds": [
+        "ginzan-river"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "古勢起屋別館下山，前往大石田站",
+            "detail": "用完早餐、晨間散步後取行李。按旅館當日通知到溫泉街集合，約 11:00 抵達大石田站，依路況有變動。",
+            "mapQuery": "古勢起屋別館 山形県尾花沢市銀山新畑417",
+            "transportId": "shuttle-down"
+          },
+          {
+            "title": "搭 Tsubasa 140，往山形方向",
+            "detail": "進站看「山形・福島方面」及「つばさ140」看板，搭已訂的上行新幹線。山形到站後由改札出站，跟「東口」指標走。",
+            "mapQuery": "JR山形駅",
+            "transportId": "ts140"
+          },
+          {
+            "title": "山形站東口 1 號乘車處轉 Z90",
+            "detail": "出東口即往「山形駅前 1番のりば」，確認車頭顯示「蔵王温泉」。新幹線預定 12:03 到，轉車約 17 分鐘。1/11 適用假日時刻，免預約但坐滿可能搭不到，改搭 13:20→13:57。",
+            "mapQuery": "蔵王温泉バスターミナル",
+            "transportId": "yamakobus"
+          },
+          {
+            "title": "在蔵王温泉巴士總站下車，走去 HAMMOND",
+            "detail": "下車站名「蔵王温泉バスターミナル」，到飯店步行約 10 分鐘。行李多或遇雪，可先問飯店免費接送時段與集合位置。",
+            "mapQuery": "BED'n ONSEN HAMMOND 蔵王温泉94-1"
+          }
+        ],
+        "sources": [
+          {
+            "label": "古勢起屋別館接駁",
+            "url": "https://www.kosekiya.jp/access/"
+          },
+          {
+            "label": "JR 山形站構內圖",
+            "url": "https://www.jreast.co.jp/estation/stations/1600.html"
+          },
+          {
+            "label": "HAMMOND 官方交通",
+            "url": "https://zao-hammond.com/access/"
+          },
+          {
+            "label": "山交 Z90 假日時刻",
+            "url": "https://www.yamagatakotsu.jp/busroute1/z90/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-4",
+      "date": "2027-01-12",
+      "title": "藏王樹冰與霧冰",
+      "locationId": "zao",
+      "hotelId": "zao",
+      "events": [
+        {
+          "id": "d4-e0",
+          "time": "早晨",
+          "title": "飯店早餐",
+          "detail": "上山前確認纜車營運與防寒裝備。"
+        },
+        {
+          "id": "d4-e1",
+          "transportId": "ropeway"
+        },
+        {
+          "id": "d4-e2",
+          "time": "09:00–11:00",
+          "title": "樹冰與藏王地藏尊",
+          "detail": "停留時間依能見度與風勢調整。"
+        },
+        {
+          "id": "d4-e3",
+          "time": "11:00–12:00",
+          "title": "山頂餐廳午餐",
+          "detail": "安排溫暖的午間休息。"
+        },
+        {
+          "id": "d4-e4",
+          "time": "12:45",
+          "title": "前往中央纜車溫泉站",
+          "detail": "保留步行與排隊時間。"
+        },
+        {
+          "id": "d4-e5",
+          "transportId": "central"
+        },
+        {
+          "id": "d4-e6",
+          "time": "午後",
+          "title": "鳥兜山展望台・霧冰",
+          "detail": "Rime Terrace 視情況安排；三五郎小屋不列入正式行程。"
+        }
+      ],
+      "meals": [
+        "早餐：飯店提供",
+        "午餐：山頂餐廳",
+        "晚餐：飯店提供"
+      ],
+      "backup": "纜車停駛或風雪過大時留在溫泉街休息，依現場公告調整。",
+      "description": "在樹冰之間，遇見東北最安靜的冬天。",
+      "photoIds": [
+        "zao"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "飯店出發，到「蔵王山麓駅」",
+            "detail": "上午先到「蔵王ロープウェイ 蔵王山麓駅」。看山麓線往「樹氷高原駅」，確認兩段是否營運與排隊狀況。優先乘車券目前尚未預約。",
+            "mapQuery": "蔵王ロープウェイ 蔵王山麓駅",
+            "transportId": "ropeway"
+          },
+          {
+            "title": "樹冰高原站換山頂線",
+            "detail": "在「樹氷高原駅」下車後換乘「山頂線」，往「地蔵山頂駅」。看樹冰、地藏尊及山頂午餐後，依原路搭山頂線轉山麓線下山。",
+            "mapQuery": "蔵王ロープウェイ 地蔵山頂駅"
+          },
+          {
+            "title": "步行換到「中央ロープウェイ 温泉駅」",
+            "detail": "12:45 預計前往中央纜車的「温泉駅」，這是另一個山腳站。搭到「鳥兜駅」，步行前往鳥兜山展望台。Rime Terrace 依天氣和時間安排，回程循原路下山。",
+            "mapQuery": "蔵王中央ロープウェイ 温泉駅",
+            "transportId": "central"
+          },
+          {
+            "title": "強風或停駛時留在溫泉街",
+            "detail": "若山頂線停駛，依山麓線、中央纜車當天公告決定是否搭乘；兩處都不適合上山時，留在溫泉街活動。",
+            "mapQuery": "蔵王温泉バスターミナル"
+          }
+        ],
+        "sources": [
+          {
+            "label": "藏王纜車官方",
+            "url": "https://www.zaoropeway.co.jp/winter/guide.php"
+          },
+          {
+            "label": "中央纜車官方",
+            "url": "https://zaochuoropeway.co.jp/jp/winter/guide.php"
+          },
+          {
+            "label": "藏王營運狀況",
+            "url": "https://zaomountainresort.com/ropeway-lift-information/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-5",
+      "date": "2027-01-13",
+      "title": "藏王返回仙台",
+      "locationId": "zao",
+      "hotelId": "sendai",
+      "events": [
+        {
+          "id": "d5-e0",
+          "time": "早晨",
+          "title": "飯店早餐",
+          "detail": "悠閒享受最後一個藏王早晨。"
+        },
+        {
+          "id": "d5-e1",
+          "time": "10:00",
+          "title": "退房・寄放行李",
+          "detail": "溫泉街散步與午餐。"
+        },
+        {
+          "id": "d5-e2",
+          "time": "14:30",
+          "title": "領取行李",
+          "detail": "建議 15:10 抵達巴士總站。"
+        },
+        {
+          "id": "d5-e3",
+          "transportId": "express"
+        },
+        {
+          "id": "d5-e4",
+          "time": "晚間",
+          "title": "入住仙台西口飯店",
+          "detail": "晚餐自由安排。"
+        }
+      ],
+      "meals": [
+        "早餐：飯店提供",
+        "午餐：溫泉街自理",
+        "晚餐：仙台自理"
+      ],
+      "backup": "保留藏王 → 山形站巴士 → JR 仙山線 → 仙台備案；班次須重新查核，不沿用 PPT 舊時刻。",
+      "description": "把雪山留在身後，回到城市的溫暖。",
+      "photoIds": [
+        "zao-snow"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "退房寄放，14:30 領回行李",
+            "detail": "10:00 退房寄放，14:30 領行李後步行到「蔵王温泉バスターミナル」。飯店到總站約 10 分鐘，積雪時多留時間。",
+            "mapQuery": "蔵王温泉バスターミナル"
+          },
+          {
+            "title": "15:10 前到總站，搭已訂直達巴士",
+            "detail": "在總站確認「仙台駅東口」方向與當日乘車處，備妥個人乘車憑證。15:30 出發，約 16:55 到仙台站東口。",
+            "mapQuery": "蔵王温泉バスターミナル",
+            "transportId": "express"
+          },
+          {
+            "title": "仙台東口穿過車站，到西口飯店",
+            "detail": "下車後跟「JR仙台駅」與「東西自由通路」指標穿過車站，往西口行人平台步行約 4 分鐘。遇雪雨可改走地下鐵「西1」出口，飯店櫃檯在 4 樓。",
+            "mapQuery": "ダイワロイネットホテル仙台西口 PREMIER 仙台市青葉区中央3-7-25"
+          },
+          {
+            "title": "備案：C2 巴士到山形，再搭 JR 仙山線",
+            "detail": "直達車停駛等情況下，從同一總站找 C2「山形駅前」方向，搭到終點「山形駅前」，不要在前一站山交大樓下車。走入山形站，在 JR 改札內找「仙山線・仙台方面」，搭終點為仙台的車。當日依兩段看板重新選班；若要提早改走備案，先回飯店領行李。",
+            "backup": true,
+            "mapQuery": "JR山形駅"
+          }
+        ],
+        "sources": [
+          {
+            "label": "JR 仙台站構內圖",
+            "url": "https://www.jreast.co.jp/estation/stations/913.html"
+          },
+          {
+            "label": "仙台飯店官方交通圖",
+            "url": "https://www.daiwaroynet.jp/sendai-nishiguchi/assets/hotel_brochure.pdf#page=4"
+          },
+          {
+            "label": "直達高速巴士",
+            "url": "https://www.yamagatakotsu.jp/highwaybus/post-9.html"
+          },
+          {
+            "label": "備案 C2 巴士",
+            "url": "https://www.yamagatakotsu.jp/busroute1/c2z/"
+          },
+          {
+            "label": "備案 JR 仙山線時刻",
+            "url": "https://timetables.jreast.co.jp/timetable/list1600.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-6",
+      "date": "2027-01-14",
+      "title": "狐狸村與山寺",
+      "locationId": "fox",
+      "hotelId": "sendai",
+      "events": [
+        {
+          "id": "d6-e0",
+          "transportId": "orix"
+        },
+        {
+          "id": "d6-e1",
+          "time": "上午",
+          "title": "宮城藏王狐狸村",
+          "detail": "官方冬季營業 09:00–16:00，最後入場 15:30。出發前確認當日營運與路況。",
+          "mapQuery": "宮城蔵王キツネ村 宮城県白石市福岡八宮字川原子11-3",
+          "sources": [
+            {
+              "label": "狐狸村官方資訊",
+              "url": "https://zao-fox-village.com/"
+            }
+          ]
+        },
+        {
+          "id": "d6-e2",
+          "time": "午間",
+          "title": "午餐自理",
+          "detail": "餐廳待確認。"
+        },
+        {
+          "id": "d6-e3",
+          "time": "下午",
+          "title": "山寺立石寺",
+          "detail": "冬季參拜受付至 15:00，16:00 閉門。天候不佳可能提早閉門，石階可能結冰。",
+          "mapQuery": "山寺 宝珠山立石寺 山形県山形市山寺4456-1",
+          "sources": [
+            {
+              "label": "立石寺參拜時間",
+              "url": "https://rissyakuji.jp/"
+            }
+          ]
+        },
+        {
+          "id": "d6-e4",
+          "time": "傍晚",
+          "title": "返回仙台",
+          "detail": "車程保留彈性，不限定景點抵達時間。"
+        }
+      ],
+      "meals": [
+        "早餐：自理",
+        "午餐：自理",
+        "晚餐：自理"
+      ],
+      "backup": "若風雪影響行車或來不及在冬季受付結束前抵達，山寺可改為白石城。視當日道路與營業公告決定。",
+      "description": "狐狸、山寺與雪道，留足時間慢慢旅行。",
+      "photoIds": [
+        "fox",
+        "yamadera-snow"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "往 ORIX 仙台站前店取車",
+            "detail": "門市地址宮城県仙台市青葉区中央2丁目11−10。JR 仙台站西口出發約 8 分鐘，或由地鐵廣瀨通站「東1」出口步行約 2 分鐘。導航門市全名，避免到別家 ORIX。",
+            "mapQuery": "オリックスレンタカー 仙台駅前店 青葉区中央2-11-10",
+            "transportId": "orix"
+          },
+          {
+            "title": "櫃檯出示駕駛文件，出車前核對",
+            "detail": "帶護照、台灣駕照原件與合規日文譯本。確認雪地胎、4WD、油種、還車地址，拍照記錄車況，不租 ETC 卡。若走高速公路，確認可用一般收費車道，避開 ETC 專用入口。",
+            "mapQuery": "オリックスレンタカー 仙台駅前店 青葉区中央2-11-10"
+          },
+          {
+            "title": "先開往宮城藏王狐狸村",
+            "detail": "導航「宮城蔵王キツネ村」，宮城県白石市福岡八宮字川原子11-3。到場依園區停車標示走；山路有積雪時留寬車程。",
+            "mapQuery": "宮城蔵王キツネ村 宮城県白石市福岡八宮字川原子11-3"
+          },
+          {
+            "title": "午餐後開往山寺，從山門走石階",
+            "detail": "導航「宝珠山 立石寺」，到山寺後依現場指標停在周邊停車場，步行到登山口。冬季受付至 15:00、16:00 閉門。天候不佳可能提早，無法及時安全抵達就改走白石城，結束後返回仙台。",
+            "mapQuery": "宝珠山 立石寺 山形市山寺4456-1"
+          }
+        ],
+        "sources": [
+          {
+            "label": "ORIX 仙台站前店",
+            "url": "https://car.orix.co.jp/shops/?md=view&shops_pk=50"
+          },
+          {
+            "label": "ORIX 駕駛證件",
+            "url": "https://car.orix.co.jp/eng/userguide/ids.html"
+          },
+          {
+            "label": "狐狸村公式",
+            "url": "https://zao-fox-village.com/"
+          },
+          {
+            "label": "立石寺公式",
+            "url": "https://rissyakuji.jp/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-7",
+      "date": "2027-01-15",
+      "title": "松島海岸一日",
+      "locationId": "matsushima",
+      "hotelId": "sendai",
+      "events": [
+        {
+          "id": "d7-e0",
+          "time": "上午",
+          "title": "自駕前往松島",
+          "detail": "松島魚市場、商店街、瑞巖寺與五大堂。",
+          "mapQuery": "松島魚市場 宮城県宮城郡松島町"
+        },
+        {
+          "id": "d7-e1",
+          "transportId": "cruise"
+        },
+        {
+          "id": "d7-e2",
+          "time": "午後",
+          "title": "自由活動・甜點・伴手禮",
+          "detail": "可依胃口選海鮮、魚餅與毛豆甜點。"
+        },
+        {
+          "id": "d7-e3",
+          "transportId": "orix",
+          "transportLeg": "return"
+        }
+      ],
+      "meals": [
+        "早餐：自理",
+        "午餐：松島自理",
+        "晚餐：仙台自理"
+      ],
+      "backup": "若觀光船停航，保留商店街、寺院與室內休息；留足加油還車時間。",
+      "description": "海灣、島嶼與一份熱騰騰的海味。",
+      "photoIds": [],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "開往松島魚市場，停車後走海岸景點",
+            "detail": "第一站導航「松島魚市場」。接著依序走商店街、瑞巖寺與五大堂。若想把車停在適合步行到碼頭的位置，可依當日空位找「松島公園第五駐車場」或周邊有料停車場。",
+            "mapQuery": "松島魚市場 宮城県宮城郡松島町"
+          },
+          {
+            "title": "中央售票處買票，到中央觀光棧橋 1 號乘船",
+            "detail": "導航「松島島巡り観光船 中央乗船券売り場」，現場購買「仁王丸」船票後往「中央観光桟橋 1番のりば」排隊。暫定 13:00 出航，約 50 分鐘。若停航，保留寺院、商店街與室內休息。",
+            "mapQuery": "松島島巡り観光船 中央観光桟橋",
+            "transportId": "cruise"
+          },
+          {
+            "title": "返回仙台加油，在 19:00 前還車",
+            "detail": "回程留時間加油，用取車時確認的油種加滿，保留收據。回同一間「ORIX 仙台駅前店」，停車後確認車況及拿走行李。",
+            "transportLeg": "return",
+            "mapQuery": "オリックスレンタカー 仙台駅前店 青葉区中央2-11-10",
+            "transportId": "orix"
+          }
+        ],
+        "sources": [
+          {
+            "label": "ORIX 仙台站前店",
+            "url": "https://car.orix.co.jp/shops/?md=view&shops_pk=50"
+          },
+          {
+            "label": "觀光船售票與上船位置",
+            "url": "https://www.matsushima.or.jp/platform/"
+          },
+          {
+            "label": "觀光船時刻",
+            "url": "https://www.matsushima.or.jp/timesheet/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "day-8",
+      "date": "2027-01-16",
+      "title": "仙台朝市與返台",
+      "locationId": "sendai",
+      "hotelId": null,
+      "events": [
+        {
+          "id": "d8-e0",
+          "time": "早晨",
+          "title": "仙台朝市早餐",
+          "detail": "整理行李、退房並寄放行李。",
+          "mapQuery": "仙台朝市 仙台市青葉区中央"
+        },
+        {
+          "id": "d8-e1",
+          "time": "午間",
+          "title": "市區購物與午餐",
+          "detail": "補買伴手禮，取回行李。"
+        },
+        {
+          "id": "d8-e2",
+          "transportId": "access-out"
+        },
+        {
+          "id": "d8-e3",
+          "transportId": "flight-out"
+        }
+      ],
+      "meals": [
+        "早餐：仙台朝市",
+        "午餐：自理",
+        "晚餐：自理"
+      ],
+      "backup": "遇風雪提早前往機場；航班資訊以航空公司公告為準。",
+      "description": "帶走伴手禮，也帶走八天的雪國記憶。",
+      "photoIds": [
+        "sendai-snow-2"
+      ],
+      "routeGuide": {
+        "steps": [
+          {
+            "title": "從仙台朝市回飯店，退房寄放行李",
+            "detail": "早上從飯店步行到仙台朝市，回飯店整理行李、退房並寄放。午餐購物後先回飯店領行李，再走回 JR 仙台站西口。",
+            "mapQuery": "仙台朝市"
+          },
+          {
+            "title": "JR 仙台站搭「仙台空港」方向",
+            "detail": "由 2 樓中央改札口進站，看電子看板找「仙台空港アクセス線」與終點「仙台空港」，再到顯示的月台。約 15:00 出發，不綁班次；現行時刻可參考 15:10、15:30、15:50，遇風雪提早。抵達終點不用換車。",
+            "mapQuery": "JR仙台駅",
+            "transportId": "access-out"
+          },
+          {
+            "title": "下車走 2 樓連通橋，往國際線報到",
+            "detail": "在仙台空港站出閘，從 2 樓連通橋進航廈，跟「国際線出発」指標往台灣虎航報到櫃檯。完成報到及托運後，依指標走保安檢查、出境及登機門。",
+            "timePart": "departure",
+            "mapQuery": "仙台空港駅 宮城県",
+            "transportId": "flight-out"
+          }
+        ],
+        "sources": [
+          {
+            "label": "仙台機場官方動線",
+            "url": "https://www.sendai-airport.co.jp/access/"
+          },
+          {
+            "label": "JR 仙台站構內圖",
+            "url": "https://www.jreast.co.jp/estation/stations/913.html"
+          },
+          {
+            "label": "仙台站空港線時刻",
+            "url": "https://www.senat.co.jp/reading/sendai/"
+          },
+          {
+            "label": "國際線出發流程",
+            "url": "https://www.sendai-airport.co.jp/flight/flow-intl-departure.html"
+          }
+        ]
+      }
+    }
+  ],
+  "locations": [
+    {
+      "id": "sendai",
+      "name": "仙台",
+      "latitude": 38.26,
+      "longitude": 140.88,
+      "elevation": 40
+    },
+    {
+      "id": "ginzan",
+      "name": "銀山溫泉",
+      "latitude": 38.57,
+      "longitude": 140.53,
+      "elevation": 400
+    },
+    {
+      "id": "zao",
+      "name": "藏王溫泉街",
+      "latitude": 38.166,
+      "longitude": 140.396,
+      "elevation": 880
+    },
+    {
+      "id": "summit",
+      "name": "地藏山頂",
+      "latitude": 38.143,
+      "longitude": 140.44,
+      "elevation": 1661
+    },
+    {
+      "id": "fox",
+      "name": "宮城藏王狐狸村",
+      "latitude": 38.04,
+      "longitude": 140.53,
+      "elevation": 600
+    },
+    {
+      "id": "matsushima",
+      "name": "松島",
+      "latitude": 38.37,
+      "longitude": 141.06,
+      "elevation": 10
+    }
+  ]
+}
