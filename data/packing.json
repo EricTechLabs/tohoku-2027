@@ -1,63 +1,168 @@
 [
   {
     "id": "pack-1",
-    "category": "證件",
+    "category": "出國證件",
     "label": "護照"
   },
   {
-    "id": "pack-2",
-    "category": "證件",
-    "label": "台灣駕照與日文譯本"
-  },
-  {
-    "id": "pack-3",
-    "category": "證件",
-    "label": "信用卡與日圓現金"
-  },
-  {
-    "id": "pack-4",
-    "category": "證件",
-    "label": "離線保存個人票券（勿上傳網站）"
-  },
-  {
-    "id": "pack-5",
-    "category": "證件",
+    "id": "pack-21",
+    "category": "出國證件",
     "label": "旅遊保險資料"
   },
   {
-    "id": "pack-6",
-    "category": "冬季裝備",
-    "label": "防滑防水鞋"
+    "id": "pack-22",
+    "category": "出國證件",
+    "label": "台灣駕照正本"
   },
   {
-    "id": "pack-7",
-    "category": "冬季裝備",
-    "label": "鞋用防滑套"
+    "id": "pack-23",
+    "category": "出國證件",
+    "label": "駕照日文譯本"
   },
   {
-    "id": "pack-8",
-    "category": "冬季裝備",
-    "label": "保暖內層與中層"
+    "id": "pack-24",
+    "category": "旅費與預約",
+    "label": "信用卡"
+  },
+  {
+    "id": "pack-25",
+    "category": "旅費與預約",
+    "label": "日圓現金"
+  },
+  {
+    "id": "pack-26",
+    "category": "旅費與預約",
+    "label": "交通 IC 卡"
+  },
+  {
+    "id": "pack-27",
+    "category": "旅費與預約",
+    "label": "機票資料"
+  },
+  {
+    "id": "pack-28",
+    "category": "旅費與預約",
+    "label": "飯店訂房資料"
+  },
+  {
+    "id": "pack-29",
+    "category": "旅費與預約",
+    "label": "租車預約資料"
+  },
+  {
+    "id": "pack-30",
+    "category": "雪國穿搭",
+    "label": "發熱衣"
+  },
+  {
+    "id": "pack-31",
+    "category": "雪國穿搭",
+    "label": "保暖內搭褲"
+  },
+  {
+    "id": "pack-32",
+    "category": "雪國穿搭",
+    "label": "刷毛衣或羊毛中層"
+  },
+  {
+    "id": "pack-33",
+    "category": "雪國穿搭",
+    "label": "羽絨保暖層"
   },
   {
     "id": "pack-9",
-    "category": "冬季裝備",
+    "category": "雪國穿搭",
     "label": "防風防水外套"
   },
   {
-    "id": "pack-10",
-    "category": "冬季裝備",
-    "label": "帽子、圍巾與手套"
+    "id": "pack-34",
+    "category": "雪國穿搭",
+    "label": "長褲"
+  },
+  {
+    "id": "pack-35",
+    "category": "雪國穿搭",
+    "label": "厚襪"
+  },
+  {
+    "id": "pack-36",
+    "category": "雪國穿搭",
+    "label": "備用襪"
+  },
+  {
+    "id": "pack-37",
+    "category": "雪國穿搭",
+    "label": "毛帽或耳罩"
+  },
+  {
+    "id": "pack-38",
+    "category": "雪國穿搭",
+    "label": "圍巾或脖圍"
+  },
+  {
+    "id": "pack-39",
+    "category": "雪國穿搭",
+    "label": "保暖防水手套"
   },
   {
     "id": "pack-11",
-    "category": "冬季裝備",
+    "category": "雪國穿搭",
     "label": "暖暖包"
   },
   {
-    "id": "pack-12",
+    "id": "pack-6",
+    "category": "隨身裝備",
+    "label": "防水防滑鞋"
+  },
+  {
+    "id": "pack-7",
+    "category": "隨身裝備",
+    "label": "鞋用防滑套"
+  },
+  {
+    "id": "pack-40",
+    "category": "隨身裝備",
+    "label": "裝濕襪或防滑套的密封袋"
+  },
+  {
+    "id": "pack-41",
+    "category": "隨身裝備",
+    "label": "小背包"
+  },
+  {
+    "id": "pack-20",
+    "category": "隨身裝備",
+    "label": "保溫瓶"
+  },
+  {
+    "id": "pack-42",
+    "category": "隨身裝備",
+    "label": "太陽眼鏡"
+  },
+  {
+    "id": "pack-43",
+    "category": "隨身裝備",
+    "label": "紙巾"
+  },
+  {
+    "id": "pack-44",
+    "category": "隨身裝備",
+    "label": "隨身小零食"
+  },
+  {
+    "id": "pack-45",
     "category": "電子用品",
-    "label": "手機與充電線"
+    "label": "手機"
+  },
+  {
+    "id": "pack-46",
+    "category": "電子用品",
+    "label": "充電線"
+  },
+  {
+    "id": "pack-47",
+    "category": "電子用品",
+    "label": "充電器"
   },
   {
     "id": "pack-13",
@@ -65,38 +170,83 @@
     "label": "行動電源"
   },
   {
-    "id": "pack-14",
-    "category": "電子用品",
-    "label": "充電器與轉接頭"
-  },
-  {
     "id": "pack-15",
     "category": "電子用品",
-    "label": "網路漫遊或 eSIM"
+    "label": "eSIM 或漫遊設定"
+  },
+  {
+    "id": "pack-48",
+    "category": "電子用品",
+    "label": "下載離線地圖"
+  },
+  {
+    "id": "pack-49",
+    "category": "換洗與保養",
+    "label": "內衣"
+  },
+  {
+    "id": "pack-50",
+    "category": "換洗與保養",
+    "label": "內褲"
+  },
+  {
+    "id": "pack-51",
+    "category": "換洗與保養",
+    "label": "睡衣"
+  },
+  {
+    "id": "pack-52",
+    "category": "換洗與保養",
+    "label": "牙刷牙膏"
+  },
+  {
+    "id": "pack-53",
+    "category": "換洗與保養",
+    "label": "洗臉用品"
+  },
+  {
+    "id": "pack-54",
+    "category": "換洗與保養",
+    "label": "臉部保濕"
+  },
+  {
+    "id": "pack-55",
+    "category": "換洗與保養",
+    "label": "生理用品"
+  },
+  {
+    "id": "pack-56",
+    "category": "換洗與保養",
+    "label": "保養彩妝"
+  },
+  {
+    "id": "pack-57",
+    "category": "換洗與保養",
+    "label": "頭髮與盥洗用品"
+  },
+  {
+    "id": "pack-58",
+    "category": "生活用品",
+    "label": "護唇膏"
+  },
+  {
+    "id": "pack-59",
+    "category": "生活用品",
+    "label": "護手霜"
   },
   {
     "id": "pack-16",
     "category": "生活用品",
-    "label": "個人藥品"
+    "label": "個人常用藥"
   },
   {
-    "id": "pack-17",
+    "id": "pack-60",
     "category": "生活用品",
-    "label": "保濕用品與護唇膏"
+    "label": "隱形眼鏡與備用眼鏡"
   },
   {
-    "id": "pack-18",
+    "id": "pack-61",
     "category": "生活用品",
-    "label": "換洗衣物與襪子"
-  },
-  {
-    "id": "pack-19",
-    "category": "生活用品",
-    "label": "盥洗用品"
-  },
-  {
-    "id": "pack-20",
-    "category": "生活用品",
-    "label": "隨身水瓶"
+    "label": "髒衣袋"
   }
 ]

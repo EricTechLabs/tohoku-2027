@@ -1,5 +1,5 @@
 /* Bump BUILD for every published code OR data change. Never touch localStorage. */
-const BUILD='0.4.5',PREFIX='tohoku-2027-',CACHE=PREFIX+BUILD;
+const BUILD='0.4.6',PREFIX='tohoku-2027-',CACHE=PREFIX+BUILD;
 const FILES=['./','./index.html','./css/style.css','./js/app.js','./js/itinerary.js','./js/weather.js','./js/packing.js','./js/media.js','./data/photos.json','./data/itinerary.json','./data/hotels.json','./data/transport.json','./data/packing.json','./data/version.json','./manifest.webmanifest','./assets/images/ginzan.jpg','./assets/images/kosekiya.jpg','./assets/images/sendai-snow.jpg','./assets/images/ginzan-dusk.jpg','./assets/images/ginzan-river.jpg','./assets/images/zao.jpg','./assets/images/zao-snow.jpg','./assets/images/fox.jpg','./assets/images/yamadera-snow.jpg','./assets/images/sendai-snow-2.jpg','./assets/icons/icon.svg','./assets/icons/apple-touch-icon.png','./assets/icons/icon-192.png','./assets/icons/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(path => new Request(path, { cache: 'reload' }))))));
 self.addEventListener('message',event=>{if(event.data==='SKIP_WAITING')self.skipWaiting()});
