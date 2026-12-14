@@ -32,6 +32,43 @@
       "photoIds": [
         "sendai-snow"
       ],
+      "routeMap": [
+        {
+          "name": "仙台國際機場",
+          "lat": 38.1377,
+          "lng": 140.93095,
+          "coordinateSource": "https://mapfan.com/spots/SC3Y4,J,F",
+          "query": "仙台国際空港 国際線ターミナル",
+          "hint": "出海關後到 1 樓國際線到達大廳，依仙台空港站指標上 2 樓。"
+        },
+        {
+          "name": "仙台空港站",
+          "lat": 38.13722,
+          "lng": 140.92972,
+          "coordinateSource": "https://en.wikipedia.org/wiki/Sendai_Airport_Station",
+          "query": "仙台空港駅 宮城県",
+          "via": "walk",
+          "hint": "走連通橋到車站，搭空港 Access Line 的「仙台行」。"
+        },
+        {
+          "name": "JR 仙台站",
+          "lat": 38.26028,
+          "lng": 140.88194,
+          "coordinateSource": "https://en.wikipedia.org/wiki/Sendai_Station_(Miyagi)",
+          "query": "JR仙台駅 西口",
+          "via": "train",
+          "hint": "在終點下車，上 2 樓走中央改札口，再往西口。"
+        },
+        {
+          "name": "仙台西口 Daiwa Roynet Hotel PREMIER",
+          "lat": 38.25921,
+          "lng": 140.87905,
+          "coordinateSource": "https://mapfan.com/spots/SC3A4,J,ZZ7",
+          "query": "ダイワロイネットホテル仙台西口 PREMIER 仙台市青葉区中央3-7-25",
+          "via": "walk",
+          "hint": "進飯店後搭電梯到 4 樓櫃檯。雨雪天可走地下通道，從西1出口出地面。"
+        }
+      ],
       "routeGuide": {
         "steps": [
           {

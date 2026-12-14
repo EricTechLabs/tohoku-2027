@@ -1,0 +1,110 @@
+.route-map {
+  margin-bottom: 24px;
+}
+
+.route-map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 14px;
+}
+
+.route-map-canvas.leaflet-container {
+  height: clamp(300px, 48vw, 440px);
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--soft);
+  background-image: linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.route-map-canvas .leaflet-control-attribution {
+  color: #273f50;
+  background: #fffefaed;
+}
+
+.route-pin span, .route-map-stops button span {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #273f50;
+  color: white;
+  border: 2px solid white;
+  font: 700 14px/1 system-ui, sans-serif;
+}
+
+.route-pin span {
+  box-shadow: 0 2px 6px #273f5066;
+}
+
+.route-pin.is-selected span {
+  background: #97541e;
+}
+
+/* Separate adjacent stops at overview scale, keeping the line on their coordinates. */
+.route-pin-spread .route-pin-1 span, .route-pin-spread .route-pin-3 span {
+  translate: 16px 0;
+}
+
+.route-pin-spread .route-pin-2 span, .route-pin-spread .route-pin-4 span {
+  translate: -16px 0;
+}
+
+.route-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.route-walk::before, .route-train::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border-top: 3px solid #18557a;
+}
+
+.route-walk::before {
+  border-top: 3px dashed #97541e;
+}
+
+.route-map-stops {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr));
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.route-map-stops button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  height: 100%;
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.route-map-stops button[aria-pressed='true'] {
+  border-color: var(--gold);
+  background: var(--soft);
+}
+
+.route-stop-detail:not(:empty) {
+  padding-top: 12px;
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+}
