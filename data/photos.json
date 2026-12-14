@@ -88,5 +88,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%8C%97%E5%A4%A7%E5%AD%A6%E5%B7%A5%E5%AD%A6%E9%83%A8%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%81%A8%E5%89%B5%E9%80%A0%E5%B7%A5%E5%AD%A6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC_Jan_11,_2005.jpg",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "matsushima-godaido": {
+    "id": "matsushima-godaido",
+    "path": "./assets/images/matsushima-godaido.jpg",
+    "label": "松島五大堂實景",
+    "author": "掬茶",
+    "source": "https://commons.wikimedia.org/wiki/File:Godaido_in_Matsushima_20181007.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

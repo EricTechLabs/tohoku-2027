@@ -613,7 +613,9 @@
       ],
       "backup": "若觀光船停航，保留商店街、寺院與室內休息；留足加油還車時間。",
       "description": "海灣、島嶼與一份熱騰騰的海味。",
-      "photoIds": [],
+      "photoIds": [
+        "matsushima-godaido"
+      ],
       "routeGuide": {
         "steps": [
           {
