@@ -70,6 +70,25 @@ for day in i['days']:
    item=next(x for x in t if x['id']==step['transportId'])
    field='returnDate' if step.get('transportLeg')=='return' else 'date'
    assert item[field]==day['date']
+places=i['routeMapPlaces']
+for key, place in places.items():
+ assert place['name'] and place['query'], key
+ assert 37.8 <= place['lat'] <= 38.8 and 140 <= place['lng'] <= 141.3, key
+ assert place['coordinateSource'].startswith('https://'), key
+for day in i['days']:
+ route=day['routeMap']
+ stops=route['stops']
+ assert route['title'] and len(stops)>=2, day['id']
+ if 'localStopCount' in route:
+  start=route.get('localStopStart',0)
+  assert 0 <= start and 2 <= route['localStopCount'] < len(stops), day['id']
+  assert start + route['localStopCount'] <= len(stops), day['id']
+ assert 'via' not in stops[0], day['id']
+ used_places=[stop['place'] for stop in stops]
+ assert len(set(used_places))>=2 and all(key in places for key in used_places), day['id']
+ assert all(a!=b for a,b in zip(used_places,used_places[1:])), day['id']
+ assert all(stop['hint'] for stop in stops), day['id']
+ assert all(stop['via'] in {'walk','train','bus','shuttle','drive','ropeway'} for stop in stops[1:]), day['id']
 files=re.search(r'const FILES=\[(.*?)\];',sw).group(1)
 for path in re.findall(r"'([^']+)'",files): assert (p/path).exists(), path
 print('PASS: JSON, unique IDs, dates, references, seven nights, confirmed overrides, photo links and licenses, offline assets, release version')

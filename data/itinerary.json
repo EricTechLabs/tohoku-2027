@@ -32,43 +32,30 @@
       "photoIds": [
         "sendai-snow"
       ],
-      "routeMap": [
-        {
-          "name": "仙台國際機場",
-          "lat": 38.1377,
-          "lng": 140.93095,
-          "coordinateSource": "https://mapfan.com/spots/SC3Y4,J,F",
-          "query": "仙台国際空港 国際線ターミナル",
-          "hint": "出海關後到 1 樓國際線到達大廳，依仙台空港站指標上 2 樓。"
-        },
-        {
-          "name": "仙台空港站",
-          "lat": 38.13722,
-          "lng": 140.92972,
-          "coordinateSource": "https://en.wikipedia.org/wiki/Sendai_Airport_Station",
-          "query": "仙台空港駅 宮城県",
-          "via": "walk",
-          "hint": "走連通橋到車站，搭空港 Access Line 的「仙台行」。"
-        },
-        {
-          "name": "JR 仙台站",
-          "lat": 38.26028,
-          "lng": 140.88194,
-          "coordinateSource": "https://en.wikipedia.org/wiki/Sendai_Station_(Miyagi)",
-          "query": "JR仙台駅 西口",
-          "via": "train",
-          "hint": "在終點下車，上 2 樓走中央改札口，再往西口。"
-        },
-        {
-          "name": "仙台西口 Daiwa Roynet Hotel PREMIER",
-          "lat": 38.25921,
-          "lng": 140.87905,
-          "coordinateSource": "https://mapfan.com/spots/SC3A4,J,ZZ7",
-          "query": "ダイワロイネットホテル仙台西口 PREMIER 仙台市青葉区中央3-7-25",
-          "via": "walk",
-          "hint": "進飯店後搭電梯到 4 樓櫃檯。雨雪天可走地下通道，從西1出口出地面。"
-        }
-      ],
+      "routeMap": {
+        "title": "機場到飯店",
+        "stops": [
+          {
+            "place": "airportTerminal",
+            "hint": "出海關後到 1 樓國際線到達大廳，依仙台空港站指標上 2 樓。"
+          },
+          {
+            "place": "airportStation",
+            "via": "walk",
+            "hint": "走連通橋到車站，搭空港 Access Line 的「仙台行」。"
+          },
+          {
+            "place": "sendaiStation",
+            "via": "train",
+            "hint": "在終點下車，上 2 樓走中央改札口，再往西口。"
+          },
+          {
+            "place": "sendaiHotel",
+            "via": "walk",
+            "hint": "進飯店後搭電梯到 4 樓櫃檯。雨雪天可走地下通道，從西1出口出地面。"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -182,6 +169,35 @@
       "photoIds": [
         "ginzan-dusk"
       ],
+      "routeMap": {
+        "title": "仙台到銀山溫泉",
+        "stops": [
+          {
+            "place": "sendaiHotel",
+            "hint": "退房後由仙台站西口進站。"
+          },
+          {
+            "place": "sendaiStation",
+            "via": "walk",
+            "hint": "搭 JR 仙山線快速往山形。"
+          },
+          {
+            "place": "yamagata",
+            "via": "train",
+            "hint": "在山形站午餐，之後轉搭山形新幹線。"
+          },
+          {
+            "place": "oishida",
+            "via": "train",
+            "hint": "下車後轉搭古勢起屋別館接駁。"
+          },
+          {
+            "place": "kosekiya",
+            "via": "shuttle",
+            "hint": "抵達銀山溫泉後入住古勢起屋別館。"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -270,6 +286,35 @@
       "photoIds": [
         "ginzan-river"
       ],
+      "routeMap": {
+        "title": "銀山溫泉到藏王",
+        "stops": [
+          {
+            "place": "kosekiya",
+            "hint": "從別館搭接駁下山。"
+          },
+          {
+            "place": "oishida",
+            "via": "shuttle",
+            "hint": "進 JR 大石田站，搭 Tsubasa 140 往山形。"
+          },
+          {
+            "place": "yamagata",
+            "via": "train",
+            "hint": "由東口 1 號乘車處轉搭往藏王溫泉的 Z90。"
+          },
+          {
+            "place": "zaoBus",
+            "via": "bus",
+            "hint": "在藏王溫泉巴士總站下車。"
+          },
+          {
+            "place": "hammond",
+            "via": "walk",
+            "hint": "循飯店交通資訊步行到 HAMMOND。"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -372,6 +417,58 @@
       "photoIds": [
         "zao"
       ],
+      "routeMap": {
+        "title": "藏王樹冰與中央纜車",
+        "stops": [
+          {
+            "place": "hammond",
+            "hint": "早餐後確認兩段藏王纜車的營運狀況。"
+          },
+          {
+            "place": "sanroku",
+            "via": "walk",
+            "hint": "上午從藏王山麓站搭山麓線。"
+          },
+          {
+            "place": "juhyo",
+            "via": "ropeway",
+            "hint": "在樹冰高原站轉乘山頂線。"
+          },
+          {
+            "place": "jizo",
+            "via": "ropeway",
+            "hint": "看樹冰和地藏尊，停留後原路下山。"
+          },
+          {
+            "place": "juhyo",
+            "via": "ropeway",
+            "hint": "下山在此轉回山麓線。",
+            "shortName": "樹冰高原站（回程）"
+          },
+          {
+            "place": "sanroku",
+            "via": "ropeway",
+            "hint": "回到山麓站後，步行前往中央纜車的溫泉站。",
+            "shortName": "藏王山麓站（回程）"
+          },
+          {
+            "place": "central",
+            "via": "walk",
+            "hint": "下午改搭中央纜車，這是另一座山腳站。"
+          },
+          {
+            "place": "torikabuto",
+            "via": "ropeway",
+            "hint": "由鳥兜站步行到展望台。霧冰露台依天氣與時間安排。"
+          },
+          {
+            "place": "central",
+            "via": "ropeway",
+            "hint": "循中央纜車原路回到溫泉站。",
+            "shortName": "中央纜車溫泉站（回程）"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -459,6 +556,30 @@
       "photoIds": [
         "zao-snow"
       ],
+      "routeMap": {
+        "title": "藏王溫泉回仙台",
+        "stops": [
+          {
+            "place": "hammond",
+            "hint": "退房寄放行李，領回後前往巴士總站。"
+          },
+          {
+            "place": "zaoBus",
+            "via": "walk",
+            "hint": "在總站候車，搭已訂的仙台直達巴士。"
+          },
+          {
+            "place": "sendaiEast",
+            "via": "bus",
+            "hint": "巴士抵達仙台站東口，沿站內通道往西口。"
+          },
+          {
+            "place": "sendaiHotel",
+            "via": "walk",
+            "hint": "抵達仙台西口飯店。"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -569,6 +690,30 @@
         "fox",
         "yamadera-snow"
       ],
+      "routeMap": {
+        "title": "狐狸村、山寺與仙台",
+        "stops": [
+          {
+            "place": "orix",
+            "hint": "在仙台站前店取車，出車前核對車況與雪地配備。"
+          },
+          {
+            "place": "fox",
+            "via": "drive",
+            "hint": "依現場停車指示前往狐狸村，雪天保留行車時間。"
+          },
+          {
+            "place": "yamadera",
+            "via": "drive",
+            "hint": "按現場指示停車，再步行到山寺登山口。"
+          },
+          {
+            "place": "sendaiHotel",
+            "via": "drive",
+            "hint": "結束後返回仙台，當晚住宿為仙台西口飯店。"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -623,8 +768,8 @@
         {
           "id": "d7-e0",
           "time": "上午",
-          "title": "自駕前往松島",
-          "detail": "松島魚市場、商店街、瑞巖寺與五大堂。",
+          "title": "從仙台西口飯店自駕前往松島",
+          "detail": "松島魚市場、五大堂、瑞巖寺，再沿商店街往中央售票處。",
           "mapQuery": "松島魚市場 宮城県宮城郡松島町"
         },
         {
@@ -653,17 +798,65 @@
       "photoIds": [
         "matsushima-godaido"
       ],
+      "routeMap": {
+        "title": "松島海岸與仙台還車",
+        "localStopStart": 1,
+        "localStopCount": 5,
+        "stops": [
+          {
+            "place": "sendaiHotel",
+            "hint": "從仙台西口飯店出發，自駕前往松島魚市場。"
+          },
+          {
+            "place": "fish",
+            "via": "drive",
+            "hint": "自駕先到松島魚市場，停車後沿海岸往五大堂。"
+          },
+          {
+            "place": "godaido",
+            "via": "walk",
+            "hint": "從魚市場步行到五大堂，再往瑞巖寺。"
+          },
+          {
+            "place": "zuiganji",
+            "via": "walk",
+            "hint": "參觀後沿商店街往松島海岸休憩所，在中央售票處買票。"
+          },
+          {
+            "place": "ticket",
+            "via": "walk",
+            "hint": "在松島海岸休憩所內找「松島島巡り観光船」中央售票處的 1 號窗口，現場購買仁王丸船票。"
+          },
+          {
+            "place": "pier",
+            "via": "walk",
+            "featured": true,
+            "hint": "買票後到海邊的「中央観光桟橋 1番のりば」排隊。仁王丸暫定 13:00 出航；乘船處若有調整，以現場指示為準。"
+          },
+          {
+            "place": "orix",
+            "via": "drive",
+            "hint": "遊船與自由活動結束後回停車處，自駕回仙台。先加油，於 19:00 前回 ORIX 仙台站前店還車。",
+            "shortName": "ORIX 還車"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
-            "title": "開往松島魚市場，停車後走海岸景點",
-            "detail": "第一站導航「松島魚市場」。接著依序走商店街、瑞巖寺與五大堂。若想把車停在適合步行到碼頭的位置，可依當日空位找「松島公園第五駐車場」或周邊有料停車場。",
+            "title": "從仙台西口飯店出發，去松島魚市場",
+            "detail": "從飯店自駕到松島魚市場，停車依當日空位與指示。停好車後沿海岸走到五大堂，再往瑞巖寺。參觀後從商店街走往松島海岸休憩所。",
             "mapQuery": "松島魚市場 宮城県宮城郡松島町"
           },
           {
-            "title": "中央售票處買票，到中央觀光棧橋 1 號乘船",
-            "detail": "導航「松島島巡り観光船 中央乗船券売り場」，現場購買「仁王丸」船票後往「中央観光桟橋 1番のりば」排隊。暫定 13:00 出航，約 50 分鐘。若停航，保留寺院、商店街與室內休息。",
-            "mapQuery": "松島島巡り観光船 中央観光桟橋",
+            "title": "在中央售票處買仁王丸船票",
+            "detail": "到松島海岸休憩所，找「松島島巡り観光船」中央售票處的 1 號窗口，現場購買仁王丸船票。",
+            "mapQuery": "38.369621,141.0624186"
+          },
+          {
+            "title": "中央觀光棧橋 1 號乘船處排隊",
+            "detail": "買票後走到海邊的「中央観光桟橋 1番のりば」。暫定 13:00 出航，約 50 分鐘。乘船處若有調整，以現場指示為準；若停航，保留寺院、商店街與室內休息。",
+            "mapQuery": "38.3692275,141.0629527",
             "transportId": "cruise"
           },
           {
@@ -729,6 +922,35 @@
       "photoIds": [
         "sendai-snow-2"
       ],
+      "routeMap": {
+        "title": "仙台市區到機場",
+        "stops": [
+          {
+            "place": "market",
+            "hint": "逛完朝市後回飯店。"
+          },
+          {
+            "place": "sendaiHotel",
+            "via": "walk",
+            "hint": "退房與寄放行李。前往車站前先領回行李。"
+          },
+          {
+            "place": "sendaiStation",
+            "via": "walk",
+            "hint": "搭開往仙台空港的機場線。"
+          },
+          {
+            "place": "airportStation",
+            "via": "train",
+            "hint": "終點下車後走 2 樓連通橋。"
+          },
+          {
+            "place": "airportTerminal",
+            "via": "walk",
+            "hint": "按國際線指標前往航廈報到。"
+          }
+        ]
+      },
       "routeGuide": {
         "steps": [
           {
@@ -814,5 +1036,191 @@
       "longitude": 141.06,
       "elevation": 10
     }
-  ]
+  ],
+  "routeMapPlaces": {
+    "airportTerminal": {
+      "name": "仙台國際機場",
+      "lat": 38.1377,
+      "lng": 140.93095,
+      "coordinateSource": "https://mapfan.com/spots/SC3Y4,J,F",
+      "query": "仙台国際空港 国際線ターミナル"
+    },
+    "airportStation": {
+      "name": "仙台空港站",
+      "lat": 38.13722,
+      "lng": 140.92972,
+      "coordinateSource": "https://en.wikipedia.org/wiki/Sendai_Airport_Station",
+      "query": "仙台空港駅 宮城県"
+    },
+    "sendaiStation": {
+      "name": "JR 仙台站",
+      "lat": 38.26028,
+      "lng": 140.88194,
+      "coordinateSource": "https://en.wikipedia.org/wiki/Sendai_Station_(Miyagi)",
+      "query": "JR仙台駅 西口"
+    },
+    "sendaiHotel": {
+      "name": "仙台西口 Daiwa Roynet Hotel PREMIER",
+      "shortName": "仙台西口飯店",
+      "lat": 38.25921,
+      "lng": 140.87905,
+      "coordinateSource": "https://mapfan.com/spots/SC3A4,J,ZZ7",
+      "query": "ダイワロイネットホテル仙台西口 PREMIER 仙台市青葉区中央3-7-25"
+    },
+    "yamagata": {
+      "name": "JR 山形站",
+      "lat": 38.248708,
+      "lng": 140.327456,
+      "query": "JR山形駅",
+      "coordinateSource": "https://en.wikipedia.org/wiki/Yamagata_Station"
+    },
+    "oishida": {
+      "name": "JR 大石田站",
+      "lat": 38.595689,
+      "lng": 140.375292,
+      "query": "JR大石田駅",
+      "coordinateSource": "https://en.wikipedia.org/wiki/%C5%8Cishida_Station"
+    },
+    "kosekiya": {
+      "name": "銀山溫泉・古勢起屋別館",
+      "lat": 38.56982,
+      "lng": 140.531281,
+      "query": "古勢起屋別館 山形県尾花沢市銀山新畑417",
+      "coordinateSource": "https://www.hotelprio.com/en/hotel/japan-jp/15360941-kosekiya-bekkan-obanazawa/",
+      "shortName": "古勢起屋別館"
+    },
+    "zaoBus": {
+      "name": "藏王溫泉巴士總站",
+      "lat": 38.16743,
+      "lng": 140.3937,
+      "query": "蔵王温泉バスターミナル",
+      "coordinateSource": "https://mapcarta.com/W310732755",
+      "shortName": "藏王巴士總站"
+    },
+    "hammond": {
+      "name": "BED'n ONSEN HAMMOND",
+      "lat": 38.170551,
+      "lng": 140.395095,
+      "query": "BED'n ONSEN HAMMOND 蔵王温泉94-1",
+      "coordinateSource": "https://steller.co/p/hotel-hammond-takamiya-LMdCyMaVddSHgKAEJeXWXK",
+      "shortName": "HAMMOND 飯店"
+    },
+    "sanroku": {
+      "name": "藏王纜車・藏王山麓站",
+      "lat": 38.161659,
+      "lng": 140.395154,
+      "query": "蔵王ロープウェイ 蔵王山麓駅",
+      "coordinateSource": "https://mapfan.com/spots/S3C44,J,1Q8H",
+      "shortName": "藏王山麓站"
+    },
+    "juhyo": {
+      "name": "藏王纜車・樹冰高原站",
+      "lat": 38.15166,
+      "lng": 140.41074,
+      "query": "蔵王ロープウェイ 樹氷高原駅",
+      "coordinateSource": "https://mapcarta.com/ja/N3152528744",
+      "shortName": "樹冰高原站"
+    },
+    "jizo": {
+      "name": "藏王纜車・地藏山頂站",
+      "lat": 38.154781,
+      "lng": 140.431075,
+      "query": "蔵王ロープウェイ 地蔵山頂駅",
+      "coordinateSource": "https://keikan.pref.yamagata.jp/vp_002/",
+      "shortName": "地藏山頂站"
+    },
+    "central": {
+      "name": "藏王中央纜車・溫泉站",
+      "lat": 38.164867,
+      "lng": 140.395649,
+      "query": "蔵王中央ロープウェイ 温泉駅",
+      "coordinateSource": "https://mapfan.com/spots/SCH,J,NZ4",
+      "shortName": "中央纜車溫泉站"
+    },
+    "torikabuto": {
+      "name": "藏王中央纜車・鳥兜站",
+      "lat": 38.16578,
+      "lng": 140.41522,
+      "query": "蔵王中央ロープウェイ 鳥兜駅",
+      "coordinateSource": "https://mapcarta.com/ja/W310732761",
+      "shortName": "鳥兜站"
+    },
+    "sendaiEast": {
+      "name": "仙台站東口",
+      "lat": 38.2599,
+      "lng": 140.8837,
+      "query": "JR仙台駅 東口",
+      "coordinateSource": "https://rokechi.jp/en/locations/sendai-station-east-exit/"
+    },
+    "orix": {
+      "name": "ORIX 租車・仙台站前店",
+      "lat": 38.262683,
+      "lng": 140.877539,
+      "query": "オリックスレンタカー 仙台駅前店 青葉区中央2-11-10",
+      "coordinateSource": "https://www.navitime.co.jp/poi?spot=06017-50",
+      "shortName": "ORIX 仙台站前"
+    },
+    "fox": {
+      "name": "宮城藏王狐狸村",
+      "lat": 38.040804,
+      "lng": 140.5303,
+      "query": "宮城蔵王キツネ村 宮城県白石市福岡八宮字川原子11-3",
+      "coordinateSource": "https://touring.2strokegoat.com/p/miyagi-zao-kitsunemura/",
+      "shortName": "藏王狐狸村"
+    },
+    "yamadera": {
+      "name": "山寺・寶珠山立石寺",
+      "lat": 38.31379,
+      "lng": 140.43576,
+      "query": "宝珠山 立石寺 山形市山寺4456-1",
+      "coordinateSource": "https://japanheritage.jp/ja/yamagata/heritage/risshakuji-yamadera",
+      "shortName": "山寺立石寺"
+    },
+    "fish": {
+      "name": "松島魚市場",
+      "lat": 38.37207,
+      "lng": 141.06511,
+      "query": "松島さかな市場 宮城県宮城郡松島町",
+      "coordinateSource": "https://mapcarta.com/ja/N4541108091"
+    },
+    "zuiganji": {
+      "name": "松島瑞巖寺",
+      "lat": 38.372136,
+      "lng": 141.059578,
+      "query": "瑞巌寺 宮城県松島町",
+      "coordinateSource": "https://www.env.go.jp/jishin/park-sanriku/images/10-11.pdf#page=36",
+      "shortName": "瑞巖寺"
+    },
+    "godaido": {
+      "name": "松島五大堂",
+      "lat": 38.369719,
+      "lng": 141.064172,
+      "query": "五大堂 松島",
+      "coordinateSource": "https://www.env.go.jp/jishin/park-sanriku/images/10-11.pdf#page=36",
+      "shortName": "五大堂"
+    },
+    "pier": {
+      "name": "中央觀光棧橋 1 號乘船處",
+      "lat": 38.3692275,
+      "lng": 141.0629527,
+      "query": "38.3692275,141.0629527",
+      "coordinateSource": "https://www.google.com/maps/d/embed?mid=1P-vqX0UogB12JoiLvCiXlfKseeG4XOIV",
+      "shortName": "1 號乘船處"
+    },
+    "market": {
+      "name": "仙台朝市",
+      "lat": 38.258768,
+      "lng": 140.878962,
+      "query": "仙台朝市 仙台市青葉区中央",
+      "coordinateSource": "https://www.navitime.co.jp/poi?spot=02301-3300017"
+    },
+    "ticket": {
+      "name": "中央售票處・松島海岸休憩所",
+      "lat": 38.369621,
+      "lng": 141.0624186,
+      "query": "38.369621,141.0624186",
+      "coordinateSource": "https://www.google.com/maps/d/embed?mid=1p77611kKYwecrcRh9S8APXEHo_sh0Mcy",
+      "shortName": "中央售票處"
+    }
+  }
 }

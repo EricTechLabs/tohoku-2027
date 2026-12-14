@@ -53,7 +53,7 @@ function transport(day) {
     dateNavigation('transport', day?.id, true) +
     (day ? `<div class="day-actions transport-day-actions">
       <a class="day-transport-link" href="#days/${esc(day.id)}">返回當日行程</a>
-    </div>${routeMap(day)}${routeGuide(day, data)}` : '') +
+    </div>${routeMap(day, data.itinerary.routeMapPlaces)}${routeGuide(day, data)}` : '') +
     `<div class="stack">${items.length ? items.map(item => `
       <article class="card" id="transport-${item.id}">
         <div class="transport-top">
@@ -109,7 +109,7 @@ function render() {
     : view === 'transport' ? transport(selectedDay)
     : view === 'hotels' ? hotels(selectedDay)
     : view === 'packing' ? packingView(data.packing) : home();
-  bindRouteMap($('.route-map'), selectedDay);
+  bindRouteMap($('.route-map'), selectedDay, data.itinerary.routeMapPlaces);
   if (view === 'packing') bindPacking(data.packing, notify);
   const tabs = $('.day-tabs');
   const selectedTab = tabs?.querySelector('[aria-current="page"]');

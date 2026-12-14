@@ -11,6 +11,17 @@
   margin-bottom: 14px;
 }
 
+.route-map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.route-map-actions button {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
 .route-map-canvas.leaflet-container {
   height: clamp(300px, 48vw, 440px);
   isolation: isolate;
@@ -28,7 +39,7 @@
   background: #fffefaed;
 }
 
-.route-pin span, .route-map-stops button span {
+.route-pin span, .route-stop-number {
   display: inline-grid;
   place-items: center;
   flex: none;
@@ -42,20 +53,15 @@
 }
 
 .route-pin span {
+  width: max-content;
+  min-width: 30px;
+  padding-inline: 3px;
   box-shadow: 0 2px 6px #273f5066;
+  translate: var(--pin-x, 0) var(--pin-y, 0);
 }
 
-.route-pin.is-selected span {
+.route-pin-featured span, .route-pin.is-selected span {
   background: #97541e;
-}
-
-/* Separate adjacent stops at overview scale, keeping the line on their coordinates. */
-.route-pin-spread .route-pin-1 span, .route-pin-spread .route-pin-3 span {
-  translate: 16px 0;
-}
-
-.route-pin-spread .route-pin-2 span, .route-pin-spread .route-pin-4 span {
-  translate: -16px 0;
 }
 
 .route-map-legend {
@@ -66,23 +72,19 @@
   margin: 10px 0;
 }
 
-.route-walk::before, .route-train::before {
+.route-mode::before {
   content: '';
   display: inline-block;
   width: 20px;
   margin-right: 6px;
   vertical-align: middle;
-  border-top: 3px solid #18557a;
-}
-
-.route-walk::before {
-  border-top: 3px dashed #97541e;
+  border-top: 3px var(--route-dash) var(--route-color);
 }
 
 .route-map-stops {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  gap: 6px;
   margin: 12px 0 0;
   padding: 0;
   list-style: none;
@@ -94,13 +96,48 @@
   gap: 7px;
   width: 100%;
   height: 100%;
-  padding: 7px 10px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border-radius: 9px;
+  font-size: 14px;
+  line-height: 1.25;
   text-align: left;
+}
+
+.route-stop-number {
+  width: 22px;
+  height: 22px;
+  border: 0;
+  font-size: 12px;
+}
+
+.route-stop-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 650px) {
+  .route-map-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.route-map-more {
+  margin-top: 8px;
+  padding: 4px 12px;
+  font-size: 14px;
 }
 
 .route-map-stops button[aria-pressed='true'] {
   border-color: var(--gold);
   background: var(--soft);
+}
+
+.route-map-stops button[data-route-featured] {
+  border-color: var(--gold);
+  font-weight: 700;
+}
+
+.route-map-stops button[data-route-featured] .route-stop-number {
+  background: #97541e;
 }
 
 .route-stop-detail:not(:empty) {
