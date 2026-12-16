@@ -1033,7 +1033,7 @@ return { packingView, bindPacking };
 })();
 
 // weather
-const weather = (() => {
+const weatherModule = (() => {
 const { esc } = itinerary;
 async function weather(el,loc,date){const key=`tohoku.weather.${loc.id}.${date}`,now=Date.now(),delta=(Date.parse(date+'T00:00:00+09:00')-now)/86400000;el.innerHTML=`<h3>${esc(loc.name)} · 天氣</h3><p>查詢中…</p>`;if(delta>15||delta< -1){el.innerHTML=`<h3>${esc(loc.name)} · 天氣</h3><p>${date} ${delta>15?'尚未進入預報範圍':'已超出即時預報範圍'}。</p><p class="weather-note">不顯示推測天氣。出發前再查看預報。</p><a class="subtle" href="https://open-meteo.com/" target="_blank" rel="noopener">資料來源：Open-Meteo</a>`;return;}
 let payload,stale=false;try{const q=new URLSearchParams({latitude:loc.latitude,longitude:loc.longitude,elevation:loc.elevation,hourly:'temperature_2m,apparent_temperature,snowfall,wind_speed_10m',timezone:'Asia/Tokyo',forecast_days:16});const r=await fetch('https://api.open-meteo.com/v1/forecast?'+q,{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error();const raw=await r.json();if(!raw.hourly?.time||!raw.hourly.time.some(t=>t.startsWith(date)))throw Error();payload={raw,at:new Date().toISOString()};try{localStorage.setItem(key,JSON.stringify(payload))}catch{}}catch{try{payload=JSON.parse(localStorage.getItem(key));stale=true}catch{}}
@@ -1242,7 +1242,7 @@ const { routeMap, bindRouteMap } = route_map;
 const { sourceLinks, photoFigure, hotelAddress } = media;
 const { esc,mapLink,badge,timeline,returnTrip,transportTime,routeGuide } = itinerary;
 const { packingView,bindPacking } = packing;
-const { weather } = weather;
+const { weather } = weatherModule;
 const $=s=>document.querySelector(s);let data,registration,noticeTimer;const notify=s=>{$('#notice').textContent=s;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('#notice').textContent='',6000)};
 const japanDateFormat = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'

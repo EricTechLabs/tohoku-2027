@@ -1,6 +1,6 @@
 /* Bump BUILD for every published code OR data change. Never touch localStorage. */
 /* The DAY 1 route works offline with local code; online map tiles are not precached. */
-const BUILD='0.4.16',PREFIX='tohoku-2027-',CACHE=PREFIX+BUILD;
+const BUILD='0.4.17',PREFIX='tohoku-2027-',CACHE=PREFIX+BUILD;
 const FILES=['./','./index.html','./assets/leaflet/images/layers.png','./assets/leaflet/images/layers-2x.png','./assets/leaflet/images/marker-icon.png','./assets/leaflet/images/marker-icon-2x.png','./assets/leaflet/images/marker-shadow.png','./assets/data/photos.json','./assets/data/itinerary.json','./assets/data/hotels.json','./assets/data/transport.json','./assets/data/packing.json','./assets/data/version.json','./manifest.webmanifest','./assets/images/ginzan.jpg','./assets/images/kosekiya.jpg','./assets/images/sendai-snow.jpg','./assets/images/ginzan-dusk.jpg','./assets/images/ginzan-river.jpg','./assets/images/zao.jpg','./assets/images/zao-snow.jpg','./assets/images/fox.jpg','./assets/images/yamadera-snow.jpg','./assets/images/sendai-snow-2.jpg','./assets/images/matsushima-godaido.jpg','./icon.svg','./apple-touch-icon.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(path => new Request(path, { cache: 'reload' }))))));
 self.addEventListener('message',event=>{if(event.data==='SKIP_WAITING')self.skipWaiting()});
