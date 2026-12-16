@@ -1,7 +1,7 @@
 """Run before committing itinerary updates. No third-party dependencies."""
 import json,pathlib,datetime,re
-p=pathlib.Path(__file__).resolve().parents[1]
-def read(n):return json.loads((p/'data'/f'{n}.json').read_text())
+p=pathlib.Path(__file__).resolve().parents[2]
+def read(n):return json.loads((p/'assets'/'data'/f'{n}.json').read_text())
 def ids(a):
  v=[x['id'] for x in a];assert len(v)==len(set(v)), 'Duplicate ID';return set(v)
 i,h,t,k,v=[read(n) for n in ['itinerary','hotels','transport','packing','version']]

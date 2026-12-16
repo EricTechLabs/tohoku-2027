@@ -6,7 +6,7 @@
 - 使用者最新確認優先於 PPT，禁止自行改旅行安排或捏造未確認資訊。
 - 所有每日時間、交通、住宿以 data JSON 為來源。交通 event 引用 transportId；住宿引用 hotelId。保留穩定 ID。
 - JS 不重複寫死交通時刻。新增預約狀態需同步狀態文字與 validator。待開賣的藏王優先券絕不可標記已訂票。
-- 更新資料及程式都要更新 version.json、sw.js BUILD 與 CHANGELOG，執行 scripts/validate.py 並測試子路徑。
+- 更新資料及程式都要更新 version.json、sw.js BUILD 與 CHANGELOG，執行 assets/maintenance/validate.py 並測試子路徑。
 - 公開檔案不得含姓名、電話、email、護照、預約編號、QR Code、票券、付款或密鑰。PPT 僅本機讀取，不提交。
 - 圖片需確認授權，記錄作者、來源、授權與變更。照片與圖說不得錯配。
 - localStorage packing key 保持相容；更新程式不得清空或改壞清單。新增版本需提供無損遷移。
