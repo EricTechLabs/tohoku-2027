@@ -1,6 +1,6 @@
 /* Bump BUILD for every published code OR data change. Never touch localStorage. */
 /* The DAY 1 route works offline with local code; online map tiles are not precached. */
-const BUILD='0.4.19',PREFIX='tohoku-2027-',CACHE=PREFIX+BUILD;
+const BUILD='0.4.20',PREFIX='tohoku-2027-',CACHE=PREFIX+BUILD;
 const FILES=["./", "./index.html", "./manifest.json", "./tohoku-app-icon.svg", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
